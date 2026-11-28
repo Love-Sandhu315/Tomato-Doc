@@ -1,0 +1,38 @@
+{
+  "model": "EfficientNetV2-S",
+  "classes": [
+    "Tomato_Bacterial_spot",
+    "Tomato_Early_blight",
+    "Tomato_Late_blight",
+    "Tomato_Leaf_Mold",
+    "Tomato_Septoria_leaf_spot",
+    "Tomato_Spider_mites_Two_spotted_spider_mite",
+    "Tomato__Target_Spot",
+    "Tomato__Tomato_YellowLeaf__Curl_Virus",
+    "Tomato__Tomato_mosaic_virus",
+    "Tomato_healthy"
+  ],
+  "short_names": [
+    "Bacterial_spot",
+    "Early_blight",
+    "Late_blight",
+    "Leaf_Mold",
+    "Septoria_leaf_spot",
+    "Spider_mites_Two_spotted_spider_mite",
+    "_Target_Spot",
+    "_YellowLeaf__Curl_Virus",
+    "_mosaic_virus",
+    "healthy"
+  ],
+  "num_classes": 10,
+  "best_val_acc": 99.0,
+  "test_acc": 98.8,
+  "epochs_trained": 35,
+  "img_size": 224,
+  "batch_size": 32,
+  "split": {
+    "train": 11203,
+    "val": 2397,
+    "test": 2411
+  }
+}

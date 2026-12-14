@@ -31,25 +31,6 @@ Developed by Lovepreet Singh as a B.Tech Computer Science and Engineering final-
 - Local Phi-3 Mini inference without a paid cloud LLM API, after required models are downloaded.
 - Interactive Streamlit interface and downloadable advisory reports.
 
-## System architecture
-
-```mermaid
-flowchart TD
-    A[Tomato leaf image] --> B[Streamlit interface]
-    B --> C[RGB conversion, resize and normalization]
-    C --> D[EfficientNetV2-S classifier]
-    D --> E[Disease label and confidence]
-    E --> F[Disease-related query]
-    F --> G[MiniLM query embedding]
-    G --> H[FAISS / MMR retrieval]
-    K[Agricultural knowledge JSON] --> L[Chunking and embeddings]
-    L --> H
-    H --> I[Retrieved context and structured prompt]
-    I --> J[Phi-3 Mini via Ollama]
-    J --> M[Advisory and source references]
-    E --> N[Results dashboard]
-    M --> N
-```
 
 ## Dataset
 
